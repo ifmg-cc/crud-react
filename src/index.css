@@ -1,0 +1,17 @@
+/* Estilos globais. Os estilos de cada componente ficam nos arquivos *.module.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}

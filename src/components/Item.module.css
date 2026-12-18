@@ -1,0 +1,54 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 2px solid #f3f4f6;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.emEdicao {
+  border-color: #3949ab;
+  background: #e8eaf6;
+}
+
+.texto {
+  flex: 1;
+  word-break: break-word;
+}
+
+.acoes {
+  display: flex;
+  gap: 6px;
+}
+
+.editar,
+.remover {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.editar {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.editar:hover {
+  background: #fde68a;
+}
+
+.remover {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.remover:hover {
+  background: #fecaca;
+}
